@@ -1,24 +1,25 @@
-# GERTIE - 8-Camera Scientific Imaging Platform
+# GERTIE-DEV - 8-Camera Scientific Imaging Platform
 
-## Official GERTIE Camera System Repository
+## Official GERTIE Camera System Development Repository
 
-This is the official repository for GERTIE (Giant Eight-camera Rig for Taxon Image Extraction).
+This is the official development repository for GERTIE (Giant Eight-camera Rig for Taxon Image Extraction).
 
 ### Current Status
-- **Branch**: master (stable)  
+- **Branch**: master (active development)  
 - **Latest**: WYSIWYG aspect ratio correction (16:9 preview/capture matching)
 - **Deployment Method**: USB transfer → control1 → sync_to_slaves.sh → 8 cameras
 
 ### Repository Information
-- **Primary Repository**: [https://github.com/andrc1/GERTIE](https://github.com/andrc1/GERTIE) (this repo)
-- **Previous Development**: [https://github.com/andrc91/GERTIE-DEV](https://github.com/andrc91/GERTIE-DEV) (archived)
+- **Primary Repository**: [https://github.com/ascrane/gertie-dev](https://github.com/ascrane/gertie-dev) (this repo)
+- **Account**: ascrane (Andrew Crane)
+- **Previous Repositories**: andrc1/GERTIE, andrc91/GERTIE-DEV (archived)
 
 ## Quick Start
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/andrc1/GERTIE.git
-cd GERTIE
+git clone https://github.com/ascrane/gertie-dev.git
+cd gertie-dev
 ```
 
 ### 2. Deploy to Hardware
@@ -55,7 +56,7 @@ cp /home/andrc1/Desktop/updatelog.txt /media/usb/
 
 ## Project Structure
 ```
-GERTIE/
+gertie-dev/
 ├── master/             # GUI controller (runs on control1)
 ├── slave/              # Camera services (runs on rep1-rep8)
 ├── sync_to_slaves.sh   # Deployment script
@@ -72,7 +73,7 @@ GERTIE/
 ## Testing Workflow
 
 1. **Make changes** on MacBook
-2. **Copy to USB**: `cp -r GERTIE /Volumes/USB/`
+2. **Copy to USB**: `cp -r gertie-dev /Volumes/USB/`
 3. **Deploy on control1**: Run sync_to_slaves.sh
 4. **Test**: Run GUI with logging
 5. **Analyze**: Review updatelog.txt
@@ -86,10 +87,10 @@ GERTIE/
 - Test on hardware before merging
 
 ## Contact
-- Repository: andrc1 (primary account)
+- Repository: ascrane (Andrew Crane)
 - System: GERTIE scientific imaging platform
-- Previous development: andrc91/GERTIE-DEV (now archived)
+- Previous repositories: andrc1/GERTIE, andrc91/GERTIE-DEV (archived)
 
 ---
 *Last Updated: November 11, 2025*
-*Migrated from andrc91/GERTIE-DEV to andrc1/GERTIE*
+*Primary repository migrated to ascrane/gertie-dev*
