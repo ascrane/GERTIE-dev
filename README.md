@@ -1,24 +1,24 @@
-# GERTIE-DEV - 8-Camera Scientific Imaging Platform
+# GERTIE - 8-Camera Scientific Imaging Platform
 
-## Development Repository for GERTIE Camera System
+## Official GERTIE Camera System Repository
 
-This is the active development repository for GERTIE (Giant Eight-camera Rig for Taxon Image Extraction).
+This is the official repository for GERTIE (Giant Eight-camera Rig for Taxon Image Extraction).
 
 ### Current Status
-- **Branch**: master (baseline)  
-- **Active Fix**: WYSIWYG aspect ratio correction (16:9 preview/capture matching)
+- **Branch**: master (stable)  
+- **Latest**: WYSIWYG aspect ratio correction (16:9 preview/capture matching)
 - **Deployment Method**: USB transfer → control1 → sync_to_slaves.sh → 8 cameras
 
-### Repository Links
-- **Development Repo**: [https://github.com/andrc91/GERTIE-DEV](https://github.com/andrc91/GERTIE-DEV) (this repo)
-- **Reference System**: [https://github.com/andrc1/GERTIE](https://github.com/andrc1/GERTIE) (GOLDEN_REFERENCE)
+### Repository Information
+- **Primary Repository**: [https://github.com/andrc1/GERTIE](https://github.com/andrc1/GERTIE) (this repo)
+- **Previous Development**: [https://github.com/andrc91/GERTIE-DEV](https://github.com/andrc91/GERTIE-DEV) (archived)
 
 ## Quick Start
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/andrc91/GERTIE-DEV.git
-cd GERTIE-DEV
+git clone https://github.com/andrc1/GERTIE.git
+cd GERTIE
 ```
 
 ### 2. Deploy to Hardware
@@ -55,7 +55,7 @@ cp /home/andrc1/Desktop/updatelog.txt /media/usb/
 
 ## Project Structure
 ```
-GERTIE-DEV/
+GERTIE/
 ├── master/             # GUI controller (runs on control1)
 ├── slave/              # Camera services (runs on rep1-rep8)
 ├── sync_to_slaves.sh   # Deployment script
@@ -72,7 +72,7 @@ GERTIE-DEV/
 ## Testing Workflow
 
 1. **Make changes** on MacBook
-2. **Copy to USB**: `cp -r GERTIE-DEV /Volumes/USB/`
+2. **Copy to USB**: `cp -r GERTIE /Volumes/USB/`
 3. **Deploy on control1**: Run sync_to_slaves.sh
 4. **Test**: Run GUI with logging
 5. **Analyze**: Review updatelog.txt
@@ -86,8 +86,10 @@ GERTIE-DEV/
 - Test on hardware before merging
 
 ## Contact
-- Repository: andrc91 (acranephoto@gmail.com)
+- Repository: andrc1 (primary account)
 - System: GERTIE scientific imaging platform
+- Previous development: andrc91/GERTIE-DEV (now archived)
 
 ---
-*Last Updated: October 6, 2025*
+*Last Updated: November 11, 2025*
+*Migrated from andrc91/GERTIE-DEV to andrc1/GERTIE*
